@@ -24,11 +24,11 @@ Every one of these life side-quests taught me something valuable that stuck with
 
 ## Solo Projects
 
-- **[Elite Force for Mac](https://github.com/marinohardin/EliteForce-MacOS-Marino)** (2026). A native Apple Silicon port of *Star Trek: Voyager Elite Force*, with the single-player campaign and Holomatch multiplayer in one app.
+- **[AwayTeamEF](https://github.com/marinohardin/AwayTeamEF)** (2026). A native Apple Silicon-first and VR-enabled port of *Star Trek: Voyager Elite Force*, with the single-player campaign and Holomatch multiplayer in one app.
 - **[Centsless](https://marinoh.com/work/centsless)** (2026). A serverless personal finance app that runs in my own AWS account for well under a dollar a month.
 - **[SmashPad](https://marinoh.com/work/smashpad)** (2015 to 2021). Native iOS and Android companion app for the competitive Super Smash Bros. Melee community, with thousands of active users.
 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=marinohardin&repo=EliteForce-MacOS-Marino)](https://github.com/marinohardin/EliteForce-MacOS-Marino)
+[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=marinohardin&repo=AwayTeamEF)](https://github.com/marinohardin/AwayTeamEF)
 
 ## Team Work
 
