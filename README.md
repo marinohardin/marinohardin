@@ -28,7 +28,7 @@ Every one of these life side-quests taught me something valuable that stuck with
 - **[Centsless](https://marinoh.com/work/centsless)** (2026). A serverless personal finance app that runs in my own AWS account for well under a dollar a month.
 - **[SmashPad](https://marinoh.com/work/smashpad)** (2015 to 2021). Native iOS and Android companion app for the competitive Super Smash Bros. Melee community, with thousands of active users.
 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=marinohardin&repo=AwayTeamEF)](https://github.com/marinohardin/AwayTeamEF)
+[![ReadMe Card](https://github-stats-extended.vercel.app.vercel.app/api/pin/?username=marinohardin&repo=AwayTeamEF)](https://github.com/marinohardin/AwayTeamEF)
 
 ## Team Work
 
@@ -36,7 +36,7 @@ Every one of these life side-quests taught me something valuable that stuck with
 - **[Loan funding and servicing platform](https://marinoh.com/work/sunpower-loan-platform)**, SunPower Financial (2022 to 2024). Serverless pipeline that funds and hands off residential solar loans without anyone touching them.
 ## Tech Stack
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=marinohardin&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark" alt="ovi" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=marinohardin&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark" alt="ovi" />
 
 ### Languages
 
